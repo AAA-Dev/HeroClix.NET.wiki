@@ -12,3 +12,10 @@ The third Phase is set aside for "Quality of Life" features and for anything tha
 
 # Additional Links:
 [Current HeroClix Rules](https://wizkids.com/heroclix/gameplay/rules-format/)
+
+### Map Resources
+[Online LOF Tool](http://www.lzorro.com/hclof/)
+
+[HCMaps](https://hcmaps.jimdo.com/)
+
+[HCRealms Map Forum](http://www.hcrealms.com/forum/showthread.php?t=532783)
