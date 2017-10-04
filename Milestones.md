@@ -8,8 +8,7 @@
 
     The groundwork for characters and objects was laid during the creation of the map objects (everything under the GameElements folder) so I'll start expanding and building those classes out soon.
 
-    Time to start planning out the 'Character Support' project and creating Tasks!
-
+    Time to start planning out the 'Character Support' project and creating User Stories!
 
 ***
 # xx/xx/2017
