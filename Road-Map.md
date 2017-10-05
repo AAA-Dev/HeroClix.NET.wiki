@@ -31,8 +31,8 @@
             * Named Keywords
             * Generic Keywords
         2. Combat Symbols
-            * Standard Symbols
             * Speed
+            * Attack
             * Defense
             * Damage(Size)
         3. Combat Values
