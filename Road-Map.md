@@ -2,44 +2,44 @@
 
 ## PHASE 1
 
-* ### EPIC - Map Grid
-    * #### FEATURE - Single Tile
-        1. Walls / Borders
-        2. Terrain
-            * Blocking
-            * Hindering
-            * Water
-            * Obscuring
-            * Windows
-            * Elevated
-            * Special Tiles
-            * Marker Support
-                * Smokescreen
-                * etc...
-    * #### FEATURE - Multi-Tile Map
+* ### ~~EPIC - Map Grid~~
+    * #### ~~FEATURE - Single Tile~~
+        1. ~~Walls / Borders~~
+        2. ~~Terrain~~
+            * ~~Blocking~~
+            * ~~Hindering~~
+            * ~~Water~~
+            * ~~Obscuring~~
+            * ~~Windows~~
+            * ~~Elevated~~
+            * ~~Special Tiles~~
+            * ~~Marker Support~~
+                * ~~Smokescreen~~
+                * ~~etc...~~
+    * #### ~~FEATURE - Multi-Tile Map~~
 * ### EPIC - Single Base Characters and Objects
-    * #### FEATURE - Non Functional Information
-        1. Character Name(s)
-        2. Picture
-        3. Description
-        4. Rarity
-        5. Set
-        6. Collector's Number
-        7. etc...
-    * #### FEATURE - Functional Information
-        1. Keywords
-            * Named Keywords
-            * Generic Keywords
-        2. Combat Symbols
-            * Speed
-            * Attack
-            * Defense
-            * Damage(Size)
-        3. Combat Values
-            * Printed Values
-            * Dial Values
-        4. Token Array
-            * Dictionary (Key:TokenName, Value:Quantity)
+    * ~~#### FEATURE - Non Functional Information~~
+        1. ~~Character Name(s)~~
+        2. ~~Picture~~
+        3. ~~Description~~
+        4. ~~Rarity~~
+        5. ~~Set~~
+        6. ~~Collector's Number~~
+        7. ~~etc...~~
+    * ~~#### FEATURE - Functional Information~~
+        1. ~~Keywords~~
+            * ~~Named Keywords~~
+            * ~~Generic Keywords~~
+        2. ~~Combat Symbols~~
+            * ~~Speed~~
+            * ~~Attack~~
+            * ~~Defense~~
+            * ~~Damage(Size)~~
+        3. ~~Combat Values~~
+            * ~~Printed Values~~
+            * ~~Dial Values~~
+        4. ~~Token Array~~
+            * ~~Tokens need a TokenName, Quantity, and Designator(who assigned it)~~
     * #### FEATURE - Team Abilities
         1. Marvel
         1. DC
